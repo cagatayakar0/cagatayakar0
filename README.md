@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Çağatay Akar
 
-<!--
-**cagatayakar0/cagatayakar0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Engineering Student at Fırat University
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Third-year Computer Engineering student
+- Interested in Artificial Intelligence and Machine Learning
+- Currently improving my programming and software development skills
+- Open to internship opportunities and technical collaborations
+
+## Technical Background
+
+- Python
+- C
+- Java
+- SQL
+- Data Structures and Algorithms
+- Object-Oriented Programming
+
+## Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning
+- Natural Language Processing
+- Software Development
+
+## Education
+
+- Fırat University
+- Bachelor's Degree in Computer Engineering
+- 2023–2028 (Expected)
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/cagatayakar/)
